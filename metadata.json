@@ -1,0 +1,6 @@
+{
+  "name": "EduTizim — O'quv markazlari uchun CRM va ERP tizimi",
+  "description": "O'quv markazlari uchun davomat, sotuv voronkasi, moliya, HR, interaktiv filiallar xaritasi hamda Click va bank karta orqali obuna boshqaruvi platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
